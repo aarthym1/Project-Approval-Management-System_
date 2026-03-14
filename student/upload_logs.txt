@@ -1,0 +1,163 @@
+[2026-02-17 08:34:02] === Upload Request Started ===
+[2026-02-17 08:34:02] POST Data: {"student":"12345a","category":"1"}
+[2026-02-17 08:34:02] FILE Data: {"file":{"name":"mooc.pdf","type":"application\/pdf","tmp_name":"C:\\xampp\\tmp\\php3DC5.tmp","error":0,"size":208425}}
+[2026-02-17 08:34:02] Processing upload for student: 12345a, category: 1
+[2026-02-17 08:34:02] Found project ID: 15
+[2026-02-17 08:34:02] Upload directory: uploads/12345a/1/
+[2026-02-17 08:34:02] File: Name=mooc.pdf, Size=208425 bytes, Tmp=C:\xampp\tmp\php3DC5.tmp
+[2026-02-17 08:34:02] Temp file verified: C:\xampp\tmp\php3DC5.tmp exists
+[2026-02-17 08:34:02] Created directory: uploads/12345a/1/
+[2026-02-17 08:34:02] Generated filename: 2b41cb058f.pdf, Full path: uploads/12345a/1/2b41cb058f.pdf
+[2026-02-17 08:34:02] Project ID: 15
+[2026-02-17 08:34:02] Moving file from C:\xampp\tmp\php3DC5.tmp to uploads/12345a/1/2b41cb058f.pdf
+[2026-02-17 08:34:02] File moved successfully
+[2026-02-17 08:34:02] ERROR: Failed to save to database
+[2026-02-17 08:37:05] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:37:05] POST: {"student":"12345a","category":"6"}
+[2026-02-17 08:37:05] FILES: file
+[2026-02-17 08:37:06] Processing: student=12345a, category=6
+[2026-02-17 08:37:06] Found project ID: 15
+[2026-02-17 08:37:06] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\phpBCA.tmp
+[2026-02-17 08:37:06] Created directory: uploads/12345a/6/
+[2026-02-17 08:37:06] Moving file to: uploads/12345a/6/31ea392ca4.pdf
+[2026-02-17 08:37:06] File moved successfully
+[2026-02-17 08:37:06] ERROR: Database insert failed
+[2026-02-17 08:37:17] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:37:17] POST: []
+[2026-02-17 08:37:17] FILES: 
+[2026-02-17 08:37:17] ERROR: Missing required fields
+[2026-02-17 08:37:57] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:37:57] POST: {"student":"12345a","category":"3"}
+[2026-02-17 08:37:57] FILES: file
+[2026-02-17 08:37:57] Processing: student=12345a, category=3
+[2026-02-17 08:37:57] Found project ID: 15
+[2026-02-17 08:37:57] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\phpD3A0.tmp
+[2026-02-17 08:37:57] Created directory: uploads/12345a/3/
+[2026-02-17 08:37:57] Moving file to: uploads/12345a/3/525b4821b9.pdf
+[2026-02-17 08:37:57] File moved successfully
+[2026-02-17 08:37:57] ERROR: Database insert failed
+[2026-02-17 08:38:18] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:38:18] POST: {"student":"12345a","category":"3"}
+[2026-02-17 08:38:18] FILES: file
+[2026-02-17 08:38:18] Processing: student=12345a, category=3
+[2026-02-17 08:38:18] Found project ID: 15
+[2026-02-17 08:38:18] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\php280A.tmp
+[2026-02-17 08:38:18] Moving file to: uploads/12345a/3/56074af5c0.pdf
+[2026-02-17 08:38:18] File moved successfully
+[2026-02-17 08:38:18] ERROR: Database insert failed
+[2026-02-17 08:44:32] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:44:32] POST: {"student":"12345a","category":"7"}
+[2026-02-17 08:44:32] FILES: file
+[2026-02-17 08:44:32] Processing: student=12345a, category=7
+[2026-02-17 08:44:32] Found project ID: 15
+[2026-02-17 08:44:32] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\phpDC7E.tmp
+[2026-02-17 08:44:32] Moving file to: uploads/12345a/7/5db4ca1e6c.pdf
+[2026-02-17 08:44:32] File moved successfully
+[2026-02-17 08:44:32] ERROR: Database insert failed
+[2026-02-17 08:53:05] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:53:05] POST: {"student":"12345a","category":"1"}
+[2026-02-17 08:53:05] FILES: file
+[2026-02-17 08:53:05] Processing: student=12345a, category=1
+[2026-02-17 08:53:05] Found project ID: 15
+[2026-02-17 08:53:05] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\phpAE06.tmp
+[2026-02-17 08:53:05] Moving file to: uploads/12345a/1/85de77245b.pdf
+[2026-02-17 08:53:05] File moved successfully
+[2026-02-17 08:53:05] ERROR: Database insert failed
+[2026-02-17 08:59:32] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:59:32] POST: {"student":"12345a","category":"7"}
+[2026-02-17 08:59:32] FILES: file
+[2026-02-17 08:59:32] Processing: student=12345a, category=7
+[2026-02-17 08:59:32] Found project ID: 15
+[2026-02-17 08:59:32] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\php9978.tmp
+[2026-02-17 08:59:32] Moving file to: uploads/12345a/7/509e013a60.pdf
+[2026-02-17 08:59:32] File moved successfully
+[2026-02-17 08:59:32] SUCCESS: File uploaded - 509e013a60.pdf
+[2026-02-20 08:09:00] === NEW UPLOAD REQUEST ===
+[2026-02-20 08:09:00] POST: {"student":"arathy20","category":"1"}
+[2026-02-20 08:09:00] FILES: file
+[2026-02-20 08:09:00] Processing: student=arathy20, category=1
+[2026-02-20 08:09:00] Found project ID: 17
+[2026-02-20 08:09:00] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\php8813.tmp
+[2026-02-20 08:09:00] Created directory: uploads/arathy20/1/
+[2026-02-20 08:09:00] Moving file to: uploads/arathy20/1/53ca3a40a1.pdf
+[2026-02-20 08:09:00] File moved successfully
+[2026-02-20 08:09:00] SUCCESS: File uploaded - 53ca3a40a1.pdf
+[2026-02-20 08:42:47] === NEW UPLOAD REQUEST ===
+[2026-02-20 08:42:47] POST: {"student":"aasiya2","category":"2"}
+[2026-02-20 08:42:47] FILES: file
+[2026-02-20 08:42:47] Processing: student=aasiya2, category=2
+[2026-02-20 08:42:47] Found project ID: 18
+[2026-02-20 08:42:47] File: 53ca3a40a1.pdf, Size: 208425, Tmp: C:\xampp\tmp\php78BC.tmp
+[2026-02-20 08:42:47] Created directory: uploads/aasiya2/2/
+[2026-02-20 08:42:47] Moving file to: uploads/aasiya2/2/e85c5b2490.pdf
+[2026-02-20 08:42:47] File moved successfully
+[2026-02-20 08:42:47] SUCCESS: File uploaded - e85c5b2490.pdf
+[2026-03-04 11:29:21] === NEW UPLOAD REQUEST ===
+[2026-03-04 11:29:21] POST: {"student":"arathy20","category":"5"}
+[2026-03-04 11:29:21] FILES: file
+[2026-03-04 11:29:21] Processing: student=arathy20, category=5
+[2026-03-04 11:29:21] Found project ID: 17
+[2026-03-04 11:29:21] File: receipt (Generated on 03_03_2026 08_43 PM).pdf, Size: 6531, Tmp: C:\xampp\tmp\php46B1.tmp
+[2026-03-04 11:29:21] Created directory: uploads/arathy20/5/
+[2026-03-04 11:29:21] Moving file to: uploads/arathy20/5/32ac0648d6.pdf
+[2026-03-04 11:29:21] File moved successfully
+[2026-03-04 11:29:21] SUCCESS: File uploaded - 32ac0648d6.pdf
+[2026-03-05 05:11:47] === NEW UPLOAD REQUEST ===
+[2026-03-05 05:11:47] POST: {"student":"N1","category":"7"}
+[2026-03-05 05:11:47] FILES: file
+[2026-03-05 05:11:47] Processing: student=N1, category=7
+[2026-03-07 11:05:45] === NEW UPLOAD REQUEST ===
+[2026-03-07 11:05:45] POST: {"student":"SB30\/pu\/41760\/16","category":"1"}
+[2026-03-07 11:05:45] FILES: file
+[2026-03-07 11:05:45] Processing: student=SB30/pu/41760/16, category=1
+[2026-03-07 11:05:45] Found project ID: 1
+[2026-03-07 11:05:45] ERROR: File already exists
+[2026-03-07 11:08:02] === NEW UPLOAD REQUEST ===
+[2026-03-07 11:08:02] POST: {"student":"SB30\/pu\/41760\/16","category":"7"}
+[2026-03-07 11:08:02] FILES: file
+[2026-03-07 11:08:02] Processing: student=SB30/pu/41760/16, category=7
+[2026-03-07 11:08:02] Found project ID: 1
+[2026-03-07 11:08:02] File: Document 94.pdf, Size: 7364347, Tmp: C:\Users\amalm\Downloads\xampp\tmp\php300A.tmp
+[2026-03-07 11:08:02] Created directory: uploads/SB30pu4176016/7/
+[2026-03-07 11:08:02] Moving file to: uploads/SB30pu4176016/7/bc8408bf87.pdf
+[2026-03-07 11:08:02] File moved successfully
+[2026-03-07 11:08:02] SUCCESS: File uploaded - bc8408bf87.pdf
+[2026-03-07 11:26:07] === NEW UPLOAD REQUEST ===
+[2026-03-07 11:26:07] POST: {"student":"G14","category":"7"}
+[2026-03-07 11:26:07] FILES: file
+[2026-03-07 11:26:07] Processing: student=G14, category=7
+[2026-03-07 11:26:07] Found project ID: 14
+[2026-03-07 11:26:07] File: Document 94.pdf, Size: 7364347, Tmp: C:\Users\amalm\Downloads\xampp\tmp\phpBD6D.tmp
+[2026-03-07 11:26:07] Created directory: uploads/G14/7/
+[2026-03-07 11:26:07] Moving file to: uploads/G14/7/e98bd4ded1.pdf
+[2026-03-07 11:26:07] File moved successfully
+[2026-03-10 07:26:28] === NEW UPLOAD REQUEST ===
+[2026-03-10 07:26:28] POST: {"student":"G1","category":"7"}
+[2026-03-10 07:26:28] FILES: file
+[2026-03-10 07:26:28] Processing: student=G1, category=7
+[2026-03-10 07:26:28] Found project ID: 15
+[2026-03-10 07:26:28] File: Abstrac_UST (1).pdf, Size: 168213, Tmp: C:\Users\amalm\Downloads\xampp\tmp\php5B84.tmp
+[2026-03-10 07:26:28] Created directory: uploads/G1/7/
+[2026-03-10 07:26:28] Moving file to: uploads/G1/7/34782b02f4.pdf
+[2026-03-10 07:26:28] File moved successfully
+[2026-03-10 07:26:28] SUCCESS: File uploaded - 34782b02f4.pdf
+[2026-03-10 08:23:11] === NEW UPLOAD REQUEST ===
+[2026-03-10 08:23:11] POST: {"student":"G2","category":"7"}
+[2026-03-10 08:23:11] FILES: file
+[2026-03-10 08:23:11] Processing: student=G2, category=7
+[2026-03-10 08:23:11] Found project ID: 16
+[2026-03-10 08:23:11] File: PASSWORD MANAGEMENT SYSTEM.pdf, Size: 110119, Tmp: C:\Users\amalm\Downloads\xampp\tmp\php4928.tmp
+[2026-03-10 08:23:11] Created directory: uploads/G2/7/
+[2026-03-10 08:23:11] Moving file to: uploads/G2/7/4046edcad4.pdf
+[2026-03-10 08:23:11] File moved successfully
+[2026-03-10 08:23:11] SUCCESS: File uploaded - 4046edcad4.pdf
+[2026-03-10 17:15:11] === NEW UPLOAD REQUEST ===
+[2026-03-10 17:15:11] POST: {"student":"G3","category":"7"}
+[2026-03-10 17:15:11] FILES: file
+[2026-03-10 17:15:11] Processing: student=G3, category=7
+[2026-03-10 17:15:11] Found project ID: 17
+[2026-03-10 17:15:11] File: PASSWORD MANAGEMENT SYSTEM.pdf, Size: 110119, Tmp: C:\Users\amalm\Downloads\xampp\tmp\php4C92.tmp
+[2026-03-10 17:15:11] Created directory: uploads/G3/7/
+[2026-03-10 17:15:11] Moving file to: uploads/G3/7/00006ddf5e.pdf
+[2026-03-10 17:15:11] File moved successfully
+[2026-03-10 17:15:11] SUCCESS: File uploaded - 00006ddf5e.pdf

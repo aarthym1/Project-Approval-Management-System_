@@ -1,0 +1,19 @@
+{
+    "name": "arathy/fyp_ms",
+    "description": "my final year project",
+    "type": "project",
+    "require": {
+      "ext-json": "*",
+      "phpmailer/phpmailer": "^6.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^8.5"
+    },
+    "license": "ICS",
+    "authors": [
+        {
+            "name": "arathy-mohanan",
+            "email": "arathymohanan685@gmail.com"
+        }
+    ]
+}
